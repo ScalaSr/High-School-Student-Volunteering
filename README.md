@@ -35,19 +35,19 @@ This diagram illustrates how a student interacts with the application to plan th
 
 ```mermaid
 graph TD
-    A[Start: Visit Site] --> B[Browse Volunteer Cards]
-    B --> C{Apply Filters?}
-    C -->|Yes| D[Filter by Category, Format, Age, or PVSA status]
-    C -->|No| E[Search by Keyword / Skills]
-    D --> F[Review Filtered Cards]
+    A["Start: Visit Site"] --> B["Browse Volunteer Cards"]
+    B --> C{"Apply Filters?"}
+    C -->|Yes| D["Filter by Category, Format, Age, or PVSA status"]
+    C -->|No| E["Search by Keyword / Skills"]
+    D --> F["Review Filtered Cards"]
     E --> F
-    F --> G[Click 'View Details']
-    G --> H[Read Prerequisites, Contact Details & PVSA Eligibility]
-    H --> I{Add to Tracker?}
-    I -->|Yes| J[Add to My Summer Schedule]
+    F --> G["Click 'View Details'"]
+    G --> H["Read Prerequisites, Contact Details & PVSA Eligibility"]
+    H --> I{"Add to Tracker?"}
+    I -->|Yes| J["Add to My Summer Schedule"]
     I -->|No| B
-    J --> K[Select Age Bracket: Teen vs. Young Adult]
-    K --> L[Calculate Milestones: Bronze / Silver / Gold progress]
+    J --> K["Select Age Bracket: Teen vs. Young Adult"]
+    K --> L["Calculate Milestones: Bronze / Silver / Gold progress"]
 ```
 
 ### 2. CI/CD Deployment Flow
@@ -55,10 +55,10 @@ When updates are pushed to GitHub, a GitHub Actions workflow automatically deplo
 
 ```mermaid
 graph LR
-    Push[Push to main] --> Checkout[Checkout Repo]
-    Checkout --> Configure[Configure GitHub Pages]
-    Configure --> Upload[Upload Static Web Artifacts]
-    Upload --> Deploy[Deploy to GitHub Pages Live Site]
+    Push["Push to main"] --> Checkout["Checkout Repo"]
+    Checkout --> Configure["Configure GitHub Pages"]
+    Configure --> Upload["Upload Static Web Artifacts"]
+    Upload --> Deploy["Deploy to GitHub Pages Live Site"]
 ```
 
 ---
